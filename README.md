@@ -4,19 +4,28 @@ This repository stores the source package and reference assets for the Kimi Agen
 
 ## Source archive
 
-Original archive: `Kimi_Agent_3D模型制作规范.zip`
+- Original filename: `Kimi_Agent_3D模型制作规范.zip`
+- Original size: **108,416,563 bytes (103.4 MiB)**
+- Contents: 9 files, including the GLB models, A-pose reference, preview/check images, and the views ZIP.
+- The archive was split into five binary parts to make each part easier to transfer. The original bytes are preserved; no model was re-exported or reduced in quality.
 
-- Archive size: 108,416,563 bytes (~103.4 MiB)
-- Extracted contents: 9 files
-- The archive includes GLB model files, A-pose references, preview/check images, and a views ZIP.
+## Reassemble the archive
 
-## Upload status
+Download all five files from the release/attachments supplied with this project, place them in the same folder, then run:
 
-The repository has been initialized. The original ZIP has **not** been uploaded yet: the connected GitHub file-upload actions accept text/blob payloads but do not provide a binary file-transfer path for this 108 MB local archive.
+**Windows (Command Prompt):**
+```bat
+copy /b Kimi_Agent_3D_Model_Specifications.zip.part01+Kimi_Agent_3D_Model_Specifications.zip.part02+Kimi_Agent_3D_Model_Specifications.zip.part03+Kimi_Agent_3D_Model_Specifications.zip.part04+Kimi_Agent_3D_Model_Specifications.zip.part05 Kimi_Agent_3D_Model_Specifications.zip
+```
 
-To preserve the original files exactly, upload the ZIP through Git LFS or split it into parts and upload the parts, then add reconstruction instructions here. Do not replace the original GLB files with lower-quality exports.
+**macOS / Linux:**
+```sh
+cat Kimi_Agent_3D_Model_Specifications.zip.part01 Kimi_Agent_3D_Model_Specifications.zip.part02 Kimi_Agent_3D_Model_Specifications.zip.part03 Kimi_Agent_3D_Model_Specifications.zip.part04 Kimi_Agent_3D_Model_Specifications.zip.part05 > Kimi_Agent_3D_Model_Specifications.zip
+```
 
-## Expected package contents
+After reassembly, verify the ZIP opens normally before extracting it. The SHA-256 checksums for every part are recorded in `PARTS-SHA256.txt`.
+
+## Package contents
 
 - `apose_reference.png`
 - `character_apose.glb`
@@ -27,3 +36,7 @@ To preserve the original files exactly, upload the ZIP through Git LFS or split 
 - `character_apose_check_front.png`
 - `character_apose_check_side.png`
 - `character_apose_check_views.zip`
+
+## Binary hosting note
+
+The repository documentation and checksum manifest are committed here. The connected GitHub integration does not expose a binary upload or Git LFS transfer action, so the five binary parts are prepared separately and are **not yet stored in this repository**. Do not treat the part download links in the chat as GitHub-hosted assets.
