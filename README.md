@@ -11,7 +11,7 @@ This repository stores the source package and reference assets for the Kimi Agen
 
 ## Reassemble the archive
 
-Download all five files from the release/attachments supplied with this project, place them in the same folder, then run:
+Download all five part files from this repository, place them in the same folder, then run:
 
 **Windows (Command Prompt):**
 ```bat
@@ -39,4 +39,4 @@ After reassembly, verify the ZIP opens normally before extracting it. The SHA-25
 
 ## Binary hosting note
 
-The repository documentation and checksum manifest are committed here. The connected GitHub integration does not expose a binary upload or Git LFS transfer action, so the five binary parts are prepared separately and are **not yet stored in this repository**. Do not treat the part download links in the chat as GitHub-hosted assets.
+The five archive parts are stored in the root of this repository. Verify them with `PARTS-SHA256.txt`.
